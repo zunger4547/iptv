@@ -34,15 +34,15 @@ KBS LIFE,https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy
 KBS Story,https://kbsnw.gscdn.kbs.co.kr/kbsnw-01/kbsnw-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudy5nc2Nkbi5rYnMuY28ua3Iva2JzbnctMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODQxNjAwMX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Lj1QfEyqCYfsF4pNJivnfVC2weMFULHnOUwmC6n6o2yVrT3MsVYF1-YYRZORjVu9Qvb-RWEMz4qy7yAGfUrUu5M5BJPtrUtmsyWyHpHp8b~hk1jRFvTaY9SxIkB7EFZNmPhZ8THBdMEM7myMI610utPc6oq1OgRyNUnSPUmcq73ERbu1cvFO8kpeydH01PRAwhtq3h-CFrgWxXJpqIzdrKI3HKsZVY-xyzzohP2g0iHZXn0I~68SCyzA2p0OBr~mO5AadfL7AnHzh6Gh0UzKdxHmidErZ0sCgvzLRUvg9E-9c~eoCv4ia~n-RqWfCg6rKfNJCUxGs93KkD8cxilm~Q__
 KBS WORLD,https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODQxNTk1OX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=C0B6xEfjZeWm89T4PMb7sQ8l3ya4IkRjxWzZ7dxJnfeU-JRXWMX8bRfyh9P4LJ-vZcPf21Ix4~gIWvC2HAjFqQCfMiyk37ESX9MB~HlZCgzSBveDa4dGVyGorH0ygad65XtNOi3em0uFrfefEx0VwIN-gWsSXyu~6vHdlOV7irbGnGRFE5kopyFUPicvNzvcFfufzcykZ38Ze59PyUrjcCNWW6cwgSFR4eIxmFw1yua3SzLX4kgZyaJj2vwTJhv0yukNzQVXFjCnWeLMwFDfhFsMSlJVFEvqWbF8p4pMhTHvQIYHxTuNPSpiPWFT1x7zXiTwN~icPP-K~kvXsFbCfQ__
 KBS뉴스,https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4Mzk0MzUwfX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Jx3h4SprN0xHvd70urqGYUzuLmBmjyO-vbdMqQtVGjYoRZtUk19YdZ01dqMxoZUAla4zwdYJb3rH9wEQjo8wV~3cRWKbxD3EeRycFT-K1BBHC4b9i9nEei2i-nzFpivzMsmOWR48yfP42iiPPuyvI6cWqldVFkVetaSjFnLYH3YEVrtsk~ppgCCsMMTmtsou6zgkDAMN5Ta3RPo75w9f7cHJFiSftU8eUmYCt2N6LDvQSwjyGjKIpsQTj2ngur2OcsxhatAHZIAexsfvuMvzaAmDfxqcitS3bBoI5tZ8MX~43ac0962TfEI3JazoOCQwjTc-OSiKhnJXYasz1QzU7Q__
-SBS,https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNjEyMDIsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjE4MGMxNDA4LWI2ZmQtNGNlOC1iZTljLTA3ZTU2NjM0ZWQ0MSIsImlhdCI6MTc5ODI1NDAwMn0.vKtAJFcxWa6bourG0kKvVYKb6GUcrJ2fIZ3UUzqoVeQ
-SBS플러스,https://tvlive.sbs.co.kr/sbspluspc/sbsplus1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNjEyMDUsInBhdGgiOiIvc2JzcGx1czEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJhMzkyMTc4NC03ZDI3LTQxZjctYmYwNC05MjM3ZTM1YjFiNGEiLCJpYXQiOjE3OTgyNTQwMDV9.jLV_ocSbqwuKzyw1zRtte9tUI4knrEECqXeW2vMIe9A
-SBS퍼니,https://tvlive.sbs.co.kr/sbsetvpc/sbsetv1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNjEyMTIsInBhdGgiOiIvc2JzZXR2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjAwZmM2YWQyLTg5MGEtNGMwZi05ZTJkLWMyMGU3YWQyYzQ2YSIsImlhdCI6MTc5ODI1NDAxMn0.4zhBOZEUM5AIVt1CnL_xeKgWSStr4G7S1LeUdH_M51Q
-SBS LIFE,https://tvlive.sbs.co.kr/sbsfil/sbsfil1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNjEyMTUsInBhdGgiOiIvc2JzZmlsMS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjYyMzM5ZjE4LTVhZDItNDYzZS05YzU4LTJkNjIzMmQxMjM2YSIsImlhdCI6MTc5ODI1NDAxNX0.a9yNO3aqBGq5vnF3sm3di_HMhnPAd9tsr30uUnKZprA
+SBS,https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MDIsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjNhNWQxMjQ5LTJiZGItNDQxYi1hZjBkLWY3YzBkNWQ2NDg5NiIsImlhdCI6MTc5ODM0NzYwMn0.YA2soUuSStqxuJOd3p2Ik_kuZFR5QV0-fLZ52muI4h8
+SBS플러스,https://tvlive.sbs.co.kr/sbspluspc/sbsplus1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MDYsInBhdGgiOiIvc2JzcGx1czEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI2MDg3ZTExYy0zODBlLTRjZDktYjE0Mi1kMmVjYmVmOGNiMGIiLCJpYXQiOjE3OTgzNDc2MDZ9.a8Cz_mrHsC1mVooMx662BWvxsCkf26foN5DSd3cxIaI
+SBS퍼니,https://tvlive.sbs.co.kr/sbsetvpc/sbsetv1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MTQsInBhdGgiOiIvc2JzZXR2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImU4OTU0ZGNlLTQxNmMtNDMyMS1iMjQwLWU2ZGE3YWMyMzhmNCIsImlhdCI6MTc5ODM0NzYxNH0.lvxeFkM3kx_LkoxIRe4AUTAsd70emplmVf41i7Wf4u8
+SBS LIFE,https://tvlive.sbs.co.kr/sbsfil/sbsfil1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MTksInBhdGgiOiIvc2JzZmlsMS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImM1ZmM2ODFkLWVjOTQtNDkxNS1hNTA0LTg5NDNjN2E2ZmQ1NiIsImlhdCI6MTc5ODM0NzYxOX0.wFL0FC6APnHSu7y8gEO8Zx2SAmH8A8f1Z9_BW3MxTQY
 SBS KPOP,https://tvlive.sbs.co.kr/sbskpop/sbskpop1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTA3NTUyNzcsInBhdGgiOiIvc2Jza3BvcDEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI2YWNiOTJkNC05OGE0LTQ3NmUtODZlMC0wM2QzOTEwYjMwMmYiLCJpYXQiOjE3OTA3NDgwNzd9.8VWWfCCv2KNbqSzOX2r7gSnQAH7VeDeHijaL2lysBKk
-SBS골프,https://tvlive.sbs.co.kr/sbsgolf/sbsgolf1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNjEyMjIsInBhdGgiOiIvc2JzZ29sZjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI3YTE0NzBhNC1mMjVjLTRmNDUtOTI2Mi1iYWU3OTFjNGQzMGQiLCJpYXQiOjE3OTgyNTQwMjJ9.HmElemjzBA8J6ZXhMjBl4poK-rsRSiKv1lydsiDMEUA
-SBS Golf2,https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNjEyMjYsInBhdGgiOiIvc2JzZ29sZjIxLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiNGE5MzAzZTctMjhlNi00NjkwLTljNDAtMDY0YjQwMmE5YzY4IiwiaWF0IjoxNzk4MjU0MDI2fQ.B6yPndzvT-sBDCX7xufh8xSON2Hkeg7UUJju-y4O2xA
+SBS골프,https://tvlive.sbs.co.kr/sbsgolf/sbsgolf1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MjcsInBhdGgiOiIvc2JzZ29sZjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIzMjRkYTliZS00OWEwLTRmNzktYjMxMS1lNjQ4MDBjYmVmYWYiLCJpYXQiOjE3OTgzNDc2Mjd9.lnlLltRDHH5lEOWb0TxuLUH6RqD6a_4fTZ15Ira-TUI
+SBS Golf2,https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MzEsInBhdGgiOiIvc2JzZ29sZjIxLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiMDljZWRiNTctNmMwMy00OWM4LWE0YWQtNjM2MDVlNWFhYWFjIiwiaWF0IjoxNzk4MzQ3NjMxfQ.Z-w_fYvPvV3j10sb6zOV-tudDGirNnleXDeZBUEG5Zk
 SBS스포츠,https://tvlive.sbs.co.kr/sbsespn/sbsespn1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNTA0NTgsInBhdGgiOiIvc2JzZXNwbjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJkMjMzNTVhZS0zZWMxLTRhZGQtOGQ0OS00ZGVjMjkwMzA4MzIiLCJpYXQiOjE3OTgyNDMyNTh9.X0PXagTa5kv_HkNG8q_yKFqi3hFYyFKIi9bpqrd2e3U
-SBS Biz,https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNjEyMDksInBhdGgiOiIvc2JzY25iYzEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJjZGZkN2IyZS05YTA5LTQxM2YtYWJkZC0wMjY1ZTEyYTNlZjIiLCJpYXQiOjE3OTgyNTQwMDl9.O_WQcE5LZe6VoL3nuyX8TDi-MXShnna4gHTSwpeRn3A
+SBS Biz,https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgzNTQ4MTAsInBhdGgiOiIvc2JzY25iYzEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIyMWQ5Nzc2OC05ZWI0LTQxMzQtOTJiNS1jMjIxMTU2NzI0MmIiLCJpYXQiOjE3OTgzNDc2MTB9._zL3G1noT7J6c3VbfJT6I6JB1U7hO9pSJ6-yoDFbA8E
 MBC,https://backup.760515.xyz/playlist/MBC-playlist.m3u8
 MBC드라마넷,https://dramaottsd.imbc.com/plus_drama_sd/_definst_/drama_sd.stream/chunklist.m3u8?_lsu_sa_=6571C21703D339F42E42D58F3C31F44185E431A55B0802723CE03Ca956B630F6BFaBA35C3712954DC07B37617Fb4C1655114B1A7B1E5A01A2BFA1D9F50BF242264D5BFAA9C8F7615FCFF7BB3ABFCF4AFF601D74FF98272F5F3083E9E04E858083896482D2014E21EC5A5F43C766300002A80DCA3CD9B602307752471634C30C5&v=3
 MBC에브리원,https://every1ottsd.imbc.com/plus_every1_sd/_definst_/every1_sd.stream/chunklist.m3u8?_lsu_sa_=6811E113D3CB3BA4D34E85D33591DE4265F23A85F50BD27D3C1041a87614312668a403363DA2DE40B07C3231D6b451EBE92971F489D227856CB2BAE052F9CF12598A53B58E6B19BB78900C4D2416BFA8E846D0B7BBCC35948945578FE33CE98B59F96A2DAA0A05F768CF06AE652C45742B3BDC692D02CE01F6754AF9C77B0895&v=3
@@ -69,37 +69,37 @@ CCTV1,http://173.208.234.146/live/cctv1.m3u8
 CCTV2,http://107.150.60.122/live/cctv2hd.m3u8
 CCTV3,http://173.208.234.146/live/cctv3.m3u8
 CCTV4,http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
-CCTV5,http://107.150.60.122/live/cctv5hd.m3u8
+CCTV5,http://gmxw.7766.org:808/hls/93/index.m3u8
 CCTV5+,http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
 CCTV6,http://104.152.209.49:8181/720p/cctv6.m3u8
 CCTV7,http://107.150.60.122/live/cctv7hd.m3u8
-CCTV8,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
+CCTV8,http://gmxw.7766.org:808/hls/96/index.m3u8
 CCTV9,http://192.151.150.154/live/cctv9hd.m3u8
 CCTV10,http://173.208.234.146/live/cctv10.m3u8
 CCTV11,http://192.151.150.154/live/cctv11hd.m3u8
 CCTV12,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv12hd
 CCTV13,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd
 CCTV14,http://173.208.234.146/live/cctv14.m3u8
-CCTV15,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd
-CCTV16,http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
+CCTV15,http://gmxw.7766.org:808/hls/102/index.m3u8
+CCTV16,http://gmxw.7766.org:808/hls/169/index.m3u8
 CCTV17,http://192.151.150.154/live/cctv17hd.m3u8
 CCTV4K,http://192.151.150.154/live/cctv4k.m3u8
 CCTV8K,http://192.151.150.154/live/cctv8k.m3u8
-CCTV风云足球,http://173.208.212.130:8181/1080p/fyzq.m3u8
+CCTV风云足球,http://dassby.qqff.top:99/live/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83/index.m3u8
 CCTV高尔夫网球,http://47.97.252.137:8088/daili/gefwq.m3u8?line=0
 CCTV央视台球,http://47.97.252.137:8088/daili/ystq.m3u8?line=0
-CCTV风云剧场,http://206.187.210.30/sf/yt.php?l=0&type=play&id=fyjc
-CCTV第一剧场,http://47.97.252.137:8088/daili/dyjc.m3u8?line=0
-CCTV怀旧剧场,http://107.150.60.122/live/hjjc.m3u8
-CCTV世界地理,http://192.151.150.154/live/sjdl.m3u8
-CCTV女性时尚,http://47.97.252.137:8088/daili/nxss.m3u8?line=0
-CCTV风云音乐,http://173.208.212.130:8181/1080p/fyyy.m3u8
+CCTV风云剧场,http://221.7.49.226:50085/tsfile/live/0017_7.m3u8?key=txiptv&playlive=1&authid=0
+CCTV第一剧场,http://dassby.qqff.top:99/live/%E7%AC%AC%E4%B8%80%E5%89%A7%E5%9C%BA/index.m3u8
+CCTV怀旧剧场,http://120.238.84.45:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV世界地理,http://120.76.248.139/live/bfgd/4200000177.m3u8
+CCTV女性时尚,http://dassby.qqff.top:99/live/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A/index.m3u8
+CCTV风云音乐,http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0
 CCTV卫生健康,http://47.97.252.137:8088/daili/wsjk.m3u8?line=0
-CCTV兵器科技,http://107.150.60.122/live/gfjs.m3u8
+CCTV兵器科技,http://120.238.84.45:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV文化精品,http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
-CCTV电视指南,http://47.97.252.137:8088/daili/dszn.m3u8?line=0
+CCTV电视指南,http://120.76.248.139/live/bfgd/4200000164.m3u8
 CGTN,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
-CGTN纪录,https://0472.org/hls/cgtn.m3u8
+CGTN纪录,https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
 CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 CGTN俄语,http://russian-livews.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd.m3u8
 延边卫视,https://srs.iyb983.cn/video/ybtv1/index.m3u8
@@ -108,21 +108,21 @@ CGTN俄语,http://russian-livews.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTe
 北京卫视,http://173.208.212.130:8181/720p/bjwshd.m3u8
 北京体育,http://114.242.62.109:888/hls/22/index.m3u8
 湖南卫视,http://173.208.212.130:8181/1080p/hnwshd.m3u8
-浙江卫视,http://107.150.60.122/live/zjws4k.m3u8
+浙江卫视,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 东方卫视,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 江苏卫视,http://173.208.212.130:8181/720p/jsws.m3u8
 天津卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd
-深圳卫视,http://192.151.150.154/live/szwshd.m3u8
+深圳卫视,http://gmxw.7766.org:808/hls/45/index.m3u8
 重庆卫视,http://198.204.228.26/live/cqwshd.m3u8
-黑龙江卫视,http://110.40.170.5:8890/diai/live_iptv.php?id=39&token=sfjfd78tfk
+黑龙江卫视,http://36.110.54.118:866/hls/25/index.m3u8
 辽宁卫视,http://198.204.228.26/live/lnwshd.m3u8
 山东卫视,http://124.90.45.52:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
-安徽卫视,http://192.151.150.154/live/ahwshd.m3u8
+安徽卫视,http://gmxw.7766.org:808/hls/40/index.m3u8
 广东卫视,http://173.208.212.130:8181/720p/gdws.m3u8
 广西卫视,http://124.90.45.52:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 四川卫视,http://120.237.39.10:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&down=1
 湖北卫视,http://192.151.150.154/live/hbwshd.m3u8
-江西卫视,http://107.150.60.122/live/jxwshd.m3u8
+江西卫视,http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 河北卫视,http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
 河南卫视,http://38.75.136.137:98/gslb/dsdqbv/hawshd.m3u8?auth=test20251009
 海南卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8
@@ -130,21 +130,21 @@ CGTN俄语,http://russian-livews.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTe
 贵州卫视,http://124.90.45.52:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 吉林卫视,http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv
 甘肃卫视,http://120.198.86.186:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0
-山西卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd
-内蒙古卫视,http://107.150.60.122/live/nmgws.m3u8
+山西卫视,https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+内蒙古卫视,http://8.138.7.223/so/tool/live/20261201111421_00011.m3u8
 陕西卫视,http://192.151.150.154/live/snwshd.m3u8
 云南卫视,http://107.150.60.122/live/ynwshd.m3u8
-宁夏卫视,http://58.56.162.102:4466/newlive/live/hls/43/live.m3u8
+宁夏卫视,https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 青海卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708825.m3u8
 新疆卫视,https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-三沙卫视,http://110.40.170.5:8890/diai/live_iptv.php?id=18&token=sfjfd78tfk
+三沙卫视,http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8
 兵团卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btws
 凤凰中文,http://120.238.84.45:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 凤凰资讯,http://183.236.161.115:8960/live1171.m3u8
 凤凰香港,http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
 TVB无线新闻,http://74.91.26.218:82/live/inews.m3u8
 TVB翡翠,http://120.198.95.220:9901/tsfile/live/1004_1.m3u8?key=txiptv
-TVB明珠,http://8.218.84.3:8885/live/NlAhgdR475_p9pHeKE1G1rILoVl18Qqe36jUsiWqY5S26LQzNA-82o0LSiNo13OG6N_9Sxh8KQOfU_hyixKd9p3RIjy9Vegh_fQh33K2M2NZraQQ1HZdgnhMv-nAGJ-d4MbxOxzqnvZPnAic8L4i1ZYyIUsjL0Mb_JYCTfOEeYG4a4ZmNxH1PapVrrrSAMArc5rJg-WYPBvhMY1MKjlc6-X5SNSqoDF5Tup-0St4sKsbOeHdQlunrOCJHDiDSYN2nf8xW_Lta052t6RMBoKETw.m3u8?u=1757123819
+TVB明珠,http://116.77.33.98:44330/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
 台视新闻,http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8?
 中视新闻,http://38.64.72.148/hls/modn/list/4010/playlist.m3u8
